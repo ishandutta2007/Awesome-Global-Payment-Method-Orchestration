@@ -1,6 +1,15 @@
-# Awesome-Global-Payment-Method-Orchestration
+![Awesome Global Payment Method Orchestration Banner](assets/banner.svg)
 
-## Top Global Payment Method Orchestration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Payment-Method-Orchestration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Payment-Method-Orchestration?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome Global Payment Method Orchestration
+
+## 💳 Top Global Payment Method Orchestration Ecosystem
 
 
 
@@ -28,105 +37,122 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global payment orchestration platform (POP) market is valued at approximately **$2.15B–$2.65B** (2025) and is projected to reach **$3.13B–$3.3B** in 2026 (growing at **18%–25% CAGR**). The sector exhibits **medium market concentration**: it is moderately fragmented at the mid-market layer with 60–70+ independent pure-play orchestration vendors, while top-tier transaction volume and enterprise revenue remain concentrated among major PSPs and fintech giants (such as Stripe, Adyen, Checkout.com, Fiserv, and Worldpay).
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Key Capabilities & Best For | Pricing (Starting Tier) | Free Tier / Sandbox Limit | Company Size (Valuation / Revenue) |
+| :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- |
+| **[Stripe Payment Methods](https://stripe.com/)** | **Card networks, wallets, BNPL, and local methods through one integration**—supports cards, wallets, BNPL, bank redirects, SEPA, and bank debits; dynamically selects methods per buyer. Best for Stripe merchants wanting broad method coverage without managing multiple PSPs. | **2.9% + $0.30** per successful U.S. card charge ($0 monthly fee; +0.7% Billing, +0.5% Tax). | **Free forever Developer Sandbox (Test Mode)** — unlimited test transactions & webhooks; no free live processing. | **$159B** valuation (Feb 2026 tender); ~$5B–$6B+ est. annual net revenue. |
+| **[Adyen](https://www.adyen.com/)** | **Single-integration global payment platform with wide local method coverage**—supports cards, wallets, bank methods, BNPL, and local methods including marketplaces. Best for enterprises wanting a single provider with broad global and local method coverage. | **$0.13 (€0.12) fixed + ~0.60%** acquiring markup + Interchange++ ($0 setup/monthly fee; monthly invoice minimums may apply). | **Free forever Test/Sandbox account** — unlimited test API calls & payment simulations; no free live processing. | **$27B–$29B** market cap; ~$3.1B LTM net revenue. |
+| **[Checkout.com](https://www.checkout.com/)** | **Unified payments API with 20+ alternative payment methods**—Flow, Hosted Payments Page, and Payment Links with dynamic method display. Best for merchants wanting a modern unified API with broad APM coverage. | **Interchange++** or custom flat-rate ($0 setup & $0 monthly maintenance fees; free processing for registered charities). | **Free forever Developer Sandbox** — unlimited test API & webhook calls; no free live processing. | **$12B** valuation; ~$750M annualized net revenue. |
+| **[Nuvei](https://www.nuvei.com/)** | **Gateway to 700+ payment solutions**—supports all credit cards plus 700+ alternative methods, bank transfers, crypto/stablecoins (200+ cryptos, USDC). Best for merchants wanting the broadest method coverage including crypto. | **~2.25%+** blended/Interchange++ starting rates (negotiated setup, gateway, and monthly minimums). | **Free Sandbox environment** upon onboarding/vetting — test cards, webhooks & multi-currency; no free live processing. | **$6.3B** enterprise value (taken private by Advent International). |
+| **[Rapyd](https://www.rapyd.com/)** | **Global fintech-as-a-service with hundreds of payment methods**—supports cards, wallets, stablecoins, bank transfers, and eWallets. Best for platforms needing broad global coverage including crypto on-ramps. | **Interchange++** markup + **~$99/mo** business account fee (varies by region/volume). | **Free forever Developer Sandbox** — unlimited test API & local method simulations; no free live processing. | **$4.5B** valuation; ~$1B annual revenue. |
+| **[dLocal](https://www.dlocal.com/)** | **Emerging markets payment platform with cards, bank transfers, cash, and wallets**—supports direct (PCI-DSS) and redirect flows across LatAm, Africa, and Asia. Best for merchants expanding into emerging markets. | **4.5%–12%** per emerging-market card transaction (dLocal Go: $0 setup & $0 monthly fee). | **Free forever Developer Sandbox** — unlimited test pay-ins/payouts; no free live processing. | **$3.6B–$3.7B** market cap (NASDAQ: DLO); ~$1.6B LTM revenue. |
+| **[Primer](https://primer.io/)** | **Unified payments framework with 100+ payment methods through a single API**—visual drag-and-drop Workflows for checkout logic and multi-processor routing. Best for platforms wanting to add methods quickly without per-method integration. | **SaaS subscription + fractional per-transaction/volume commission** (custom enterprise quote). | **Free Developer Sandbox & PoC testing** during sales onboarding — test workflows & 1-click PSPs; no free live processing. | **$425M** valuation (Series B; $100M Series C); ~$18.5M (£14M) FY revenue. |
+| **[Gr4vy](https://gr4vy.com/)** | **Cloud-native payment orchestration with 100+ method types**—modern orchestration API covering cards, wallets, bank methods, BNPL, and local methods. Best for developers wanting a modern orchestration API with broad method enumeration. | **B2B SaaS subscription + per-transaction routing fee** (custom enterprise quote). | **Free Developer Sandbox** — test APIs, workflows & dashboard integrations; no free live processing. | **$115M** valuation (Series A ext.); ~$10M–$14M est. ARR. |
+| **[Spreedly](https://www.spreedly.com/)** | **Payment orchestration with broad method and gateway coverage**—single vault and orchestration layer across dozens of gateways. Best for merchants wanting a single vault across multiple gateways. | **Starts at ~$750–$2,000/mo** flat platform fee + API call volume fees. | **Free forever Developer Sandbox** — test tokenization & mock gateway routing; no free live processing. | **~$20M–$25M** est. ARR ($80M–$83M total funding; valuation undisclosed). |
+| **[IXOPAY](https://www.ixopay.com/)** | **Payment orchestration platform with hosted checkout and digital wallets**—white-label hosted pages, iframe display, and P2PE for in-person payments. Best for merchants wanting a white-label checkout with method selection. | **Custom SaaS platform fee + fractional per-transaction fee** (enterprise quote). | **Free Sandbox environment** via developer hub/sales request — test APIs, webhooks & tokenization; no free live processing. | **~$17M–$27M+** est. ARR (backed by TokenEx/K1; valuation undisclosed). |
 
 
 
-## SaaS/Hosted Platforms
+## 🛠️ Open-Source GitHub Projects
 
+- **[Hyperswitch (juspay/hyperswitch)](https://github.com/juspay/hyperswitch)** [![GitHub Repo stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  🦀 **Open-source payment orchestration platform in Rust**—built for high-scale smart routing, automatic retries, unified checkout, vaulting, and multi-PSP connectivity across global payment methods. **Best for**: engineering teams wanting a full-featured, self-hosted, production-grade orchestration switch.
 
+- **[ActiveMerchant (activemerchant/active_merchant)](https://github.com/activemerchant/active_merchant)** [![GitHub Repo stars](https://img.shields.io/github/stars/activemerchant/active_merchant?style=social&color=white)](https://github.com/activemerchant/active_merchant/stargazers)  
+  💎 **Classic Ruby payment abstraction library** (extracted from Shopify)—provides a unified Ruby API across dozens of global payment gateways and processors. **Best for**: Ruby/Rails applications needing a battle-tested multi-gateway abstraction layer.
 
-- **[Primer](https://primer.io/)**  
+- **[Payum (Payum/Payum)](https://github.com/Payum/Payum)** [![GitHub Repo stars](https://img.shields.io/github/stars/Payum/Payum?style=social&color=white)](https://github.com/Payum/Payum/stargazers)  
+  🐘 **Comprehensive PHP payment processing & modeling library**—handles offsite purchasing, subscriptions, payouts, and recurring billing across multiple gateways. **Best for**: PHP applications requiring structured payment lifecycle orchestration.
 
-  **Unified payments framework with 100+ payment methods through a single API**—connects once and activates methods via dashboard without code . **Key capabilities**: enable/disable methods per market, device, or customer segment; visual drag-and-drop Workflows for checkout logic; supports both direct and processor-linked payment methods . **Critical nuance**: payment method behavior varies by processor—iDEAL via Mollie redirects to Mollie's bank selection page, while iDEAL via Adyen lets developers build their own bank selection UI . **Best for**: platforms wanting to add multiple payment methods quickly without per-method integration work.
-
-
-
-- **[Spreedly](https://www.spreedly.com/)**  
-
-  **Payment orchestration with broad method and gateway coverage**—supports cards (Visa, Mastercard, Amex, Discover, JCB, UnionPay, and dozens of regional networks), wallets (Apple Pay, Google Pay, PayPal, Alipay, WeChat Pay, Venmo), bank debits (ACH, Bacs, SEPA, BECS, Pre-authorized debit in Canada), bank redirects, BNPL (Affirm, Afterpay/Clearpay, PayPal Credit), cash vouchers, and real-time payments . **Critical caveat**: **not all methods are supported across all gateways**—check with your gateway for specific method availability . **Best for**: merchants wanting a single vault and orchestration layer across multiple gateways—accepting that method coverage depends on your connected gateways.
-
-
-
-- **[IXOPAY](https://www.ixopay.com/)**  
-
-  **Payment orchestration platform with hosted checkout and digital wallets**—offers cards, digital wallets (Apple Pay, Google Pay), alternative payment methods (PayPal, local bank options), and payment method selection on hosted pages . **Checkout options**: customize the page to reflect your brand, present relevant methods without building the payment form yourself; iframe display supported depending on configuration . **Point-to-Point Encryption (P2PE)** available for in-person payments . **Best for**: merchants wanting a white-label checkout with method selection—accepting that available methods and flows depend on your providers and markets.
-
-
-
-- **[Gr4vy](https://gr4vy.com/)**  
-
-  **Cloud-native payment orchestration with 100+ method types**—API exposes method types including cards (credit, debit, prepaid), wallets (Apple Pay, Google Pay, PayPal, Venmo, Alipay, WeChat Pay), bank methods (ACH, Bacs, SEPA, Interac, PIX), BNPL (Affirm, Afterpay, Clearpay, Klarna, Sezzle, Zip), and local methods (iDEAL, Bancontact, BLIK, Giropay, Multibanco, OXXO, PayNow, UPI) . **Card network support**: Visa, Mastercard, Amex, Discover, JCB, UnionPay, and regional networks . **Best for**: developers wanting a modern orchestration API with broad method type enumeration—accepting that actual availability depends on connected providers.
-
-
-
-- **[Adyen](https://www.adyen.com/)**  
-
-  **Single-integration global payment platform with wide local method coverage**—supports cards (Visa, Mastercard, Amex, Discover, JCB, Diners, UnionPay, Carte Bancaire, eftpos Australia, Girocard, Maestro), wallets (Apple Pay, Google Pay, PayPal, WeChat Pay), bank methods (ACH Direct Debit, iDEAL, Trustly, PayTo, open banking), BNPL (Afterpay, Clearpay, Klarna), and local methods (Bancontact, Blik, MB Way, MobilePay, Multibanco, TWINT, Vipps) . **Marketplace support**: all listed methods are available for marketplaces . **Best for**: enterprises wanting a single provider with broad global and local method coverage—accepting that methods must be configured in your Customer Area.
-
-
-
-- **[Checkout.com](https://www.checkout.com/)**  
-
-  **Unified payments API with 20+ alternative payment methods**—Flow, Hosted Payments Page, and Payment Links all support cards, Apple Pay, Google Pay, AlipayCN, AlipayHK, Alma, Bancontact, Benefit, BLIK, Bizum, Dana, EPS, GCash, iDEAL, Klarna, Kakao Pay, KNET, MB WAY, MobilePay, Multibanco, Octopus, PayNow, PayPal (Pay Now and Pay Later), Przelewy24, QPay, SEPA Direct Debit, stc Pay, Swish, Tabby, Tamara, Touch 'n Go, TrueMoney, TWINT, Venmo, Vipps, and WeChat Pay . **Key capability**: adds new payment methods without any code and dynamically displays relevant methods based on customer device and region . **Best for**: merchants wanting a modern unified API with broad APM coverage and dynamic method display.
-
-
-
-- **[Stripe Payment Methods](https://stripe.com/)**  
-
-  **Card networks, wallets, BNPL, and local methods through one integration**—cards (Visa, Mastercard, Amex, Discover, JCB, Diners, China UnionPay, Cartes Bancaires), wallets (Apple Pay, Google Pay, PayPal, Stripe Link), BNPL, bank redirects (iDEAL, Bancontact, Przelewy24, EPS, BLIK, Multibanco, TWINT, PayNow), SEPA and bank debits . **How method selection works**: Stripe chooses which methods to show per buyer based on country, currency, amount, and device support—enable methods in Dashboard → Settings → Payment methods . **Critical nuance**: the plugin does not hard-code a payment method list—method availability is driven entirely by your Stripe Dashboard . **Best for**: Stripe merchants wanting broad method coverage without managing multiple PSPs—accepting that method availability is controlled by Stripe's per-buyer selection logic.
-
-
-
-- **[Rapyd](https://www.rapyd.com/)**  
-
-  **Global fintech-as-a-service with hundreds of payment methods**—supports Visa, Mastercard, Apple Pay, Google Pay, stablecoins, bank transfers, and popular eWallets for crypto exchanges and marketplaces . **Best for**: platforms needing broad global coverage including crypto on-ramps—accepting that complete method details require contacting Rapyd.
-
-
-
-- **[dLocal](https://www.dlocal.com/)**  
-
-  **Emerging markets payment platform with cards, bank transfers, cash, and wallets**—cards (Visa, Mastercard, Amex) with 3DS, installments, and network tokens; bank transfers (direct or redirect flow); cash payments via payment slips at convenience stores or banks; digital wallets (PayPal, Apple Pay, Google Pay) with tokenized payments . **Payment flows**: **direct flow** (payer completes payment without leaving the site—requires PCI-DSS compliance) vs. **redirect flow** (payer redirected to dLocal-hosted or third-party page—simplifies compliance) . **Best for**: merchants expanding into Latin America, Africa, and Asia—accepting that method coverage varies by country and flow type.
-
-
-
-- **[Nuvei](https://www.nuvei.com/)**  
-
-  **Gateway to 700+ payment solutions**—supports all credit cards plus 700+ alternative methods, bank transfers (ACH, RTP, FedNow, SEPA, SEPA Instant, Faster Payments, Interac), crypto and digital assets (100+ fiat currencies, 200+ cryptocurrencies, USDC on 14 blockchains), and stablecoin payments . **Crypto capabilities**: fiat on/off-ramp, turnkey crypto experience, zero fraud and chargeback risk for crypto payments . **Best for**: merchants wanting the broadest method coverage including crypto and stablecoins—accepting enterprise-scale onboarding.
-
-
-
-## Open-Source GitHub Projects
-
-
+- **[Omnipay (thephpleague/omnipay)](https://github.com/thephpleague/omnipay)** [![GitHub Repo stars](https://img.shields.io/github/stars/thephpleague/omnipay?style=social&color=white)](https://github.com/thephpleague/omnipay/stargazers)  
+  🔌 **Framework-agnostic, multi-gateway PHP payment processing library**—uses modular per-gateway driver packages behind a consistent API. **Best for**: PHP developers wanting lightweight, pluggable multi-PSP support.
 
 - **[payment (Go package)](https://pkg.go.dev/module/payment)**  
-
-  **Modular and extensible payment orchestration system** (v0.2.0)—follows a **gateway-based architecture** separating protocol-level concerns from domain logic, designed to be imported into other repositories . **Core components**: **PaymentGateway** interface (session creation, webhook parsing, real-time validation formatting); **GatewayRegistry** (discovery and lookup, configuration injection, sanitized metadata for UI); **PaymentRepository** (GORM persistence for `PaymentTransaction` records); **PaymentService** (high-level orchestrator coordinating gateway logic, database, and internal events); **HTTPHandler** (RESTful endpoints for public and internal use) . **Configuration**: `payment_methods.json` is the source of truth for available methods—each method has an ID, `is_active` flag, render info (display name, description, display order), and config (e.g., base URL) . **Integration pattern**: implement `PaymentGateway` per processor (e.g., LankaPay, GovPay), instantiate the registry with a factory map, and set up the orchestrator . **Best for**: Go developers wanting a modular orchestration framework with explicit gateway interfaces and a JSON-driven method registry—accepting that **you must implement each gateway integration yourself** .
-
-
-
-### Additional Strong Open-Source Options
+  🐹 **Modular and extensible payment orchestration system** (v0.2.0)—follows a **gateway-based architecture** separating protocol-level concerns from domain logic (`PaymentGateway` interface, `GatewayRegistry`, `PaymentRepository`, `PaymentService`, `HTTPHandler`, and `payment_methods.json` source of truth). **Best for**: Go developers wanting a modular orchestration framework where you implement each gateway integration yourself.
 
 
 
-- **None identified beyond the `payment` Go package for dedicated payment method orchestration.** The search results do not surface other open-source projects with comparable gateway registry, method configuration, and orchestrator patterns.
-
-
-
-**Frameworks for building custom systems**: **payment (Go package)** provides the most complete open-source orchestration foundation—a `PaymentGateway` interface for processor integrations, a `GatewayRegistry` for method discovery, and a `payment_methods.json` source of truth . **No open-source project provides pre-built gateway integrations**—you must implement each processor's `PaymentGateway` (session creation, webhook parsing, validation formatting) yourself . For **method coverage**, commercial orchestration platforms (Primer, Spreedly, Gr4vy) provide the certified integrations and local method knowledge that open-source frameworks require you to build .
-
-
-
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -144,7 +170,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -161,6 +187,19 @@ Star the repo if you find it useful!
 - **Nuvei's 700+ method claim includes crypto and stablecoins**: Supports all credit cards plus 700+ alternative methods, 100+ fiat currencies, 200+ cryptocurrencies, and USDC on 14 blockchains—verify which methods are relevant to your markets and whether crypto settlement fits your risk model .
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payment-Method-Orchestration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Payment Method Orchestration**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new orchestration tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
